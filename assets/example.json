@@ -1,0 +1,9 @@
+{
+  "title": "Offline checklist",
+  "intro": "Illustrative mobile spec. No device tests performed.",
+  "chapters": [["Task","Add an item without a connection."],["Layout","Stretch the input and keep Save above the keyboard."]],
+  "evidence": {"E1":"Synthetic brief, requirement 1"},
+  "pages": [["P1","Checklist","Type and save to append an item","E1"]],
+  "components": [["C1","P1","Save","44 dp high, disabled when empty"]],
+  "rules": [["R1","Add item","Enter text offline and tap Save","Persist one item","Retain input on failure","P1","E1","T1","Double tap Save and verify only one new row","Not run"]]
+}

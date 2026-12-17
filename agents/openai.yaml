@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Documentation"
+  short_description: "Write and audit product specs, UI states, and acceptance tests"
+  default_prompt: "Use $app-documentation to document this app, link rules to screens and tests, and identify platform differences and evidence gaps."

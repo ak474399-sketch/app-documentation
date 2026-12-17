@@ -1,0 +1,13 @@
+Dimension,Weight,Check1,Check2,Check3,Check4
+Scope and version,8,Goal and audience,Platform versions,Exclusions,Conflict resolution
+Navigation,8,Entry points,Primary path,Error returns,State restoration
+Business logic,10,Entities and counts,Rule sources,Transitions,Boundary cases
+Visual system,12,Canvas units,Color and type,Size constraints,Motion and adaptation
+Components and assets,10,Standalone previews,Properties and geometry,Original asset index,Per-component accessibility
+Screen fidelity,10,Screenshots per screen,Actions per screen,Layout per screen,Measured platform parity
+Monetization,8,Triggers and caching,Charges and quotas,Failure and retry,Concurrency and migration
+Permissions and engagement,8,Prompt timing,Denial and recovery,Frequency and opt-out,OS differences
+Interfaces and data,8,Identity boundaries,Fields and errors,Idempotency and storage,Deletion and retention
+Analytics and performance,6,Event dictionary,Metric definitions,Measurement procedure,Measured samples
+Acceptance,8,Linked IDs,Executable expectations,Evidence levels,Complete platform retests
+Maintenance,4,Entry and environment,Change log,Rollback,Reproducible checks
